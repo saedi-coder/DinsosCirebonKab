@@ -302,15 +302,24 @@ body{margin:0;padding:16px;background:#f1f5f9}
   #pln-tab-panel .pln_donut_canvas_wrap { margin: 0px auto; }
 }
 #pln-tab-panel .pln_donut_canvas_wrap { position: relative; width: 138px; height: 138px; flex-shrink: 0; }
-#pln-tab-panel .pln_donut_center { position: absolute; inset: 0px; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 800; color: rgb(15, 23, 42); pointer-events: none; font-variant-numeric: tabular-nums; }
+#pln-tab-panel .pln_donut_center { position: absolute; inset: 0px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.12; text-align: center; padding: 0px 6px; font-size: 17px; font-weight: 800; color: rgb(15, 23, 42); pointer-events: none; font-variant-numeric: tabular-nums; }
+#pln-tab-panel .pln_top_center_lbl { display: none; font-size: 9px; font-weight: 800; letter-spacing: 0.01em; margin-bottom: 2px; max-width: 80px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#pln-tab-panel .pln_donut_center.is-hover .pln_top_center_lbl { display: block; }
+#pln-tab-panel .pln_top_center_main { font-size: 17px; font-weight: 800; color: rgb(15, 23, 42); }
+#pln-tab-panel .pln_donut_center.is-hover .pln_top_center_main { font-size: 15px; }
+#pln-tab-panel .pln_top_center_sub { display: none; font-size: 10px; font-weight: 700; color: rgb(71, 85, 105); margin-top: 2px; }
+#pln-tab-panel .pln_donut_center.is-hover .pln_top_center_sub { display: block; }
 #pln-tab-panel .pln_donut_legend { flex: 1 1 0%; min-width: 0px; max-height: 156px; overflow-y: auto; display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 5px 8px; padding-right: 4px; align-content: start; }
 @media (max-width: 1140px) {
   #pln-tab-panel .pln_donut_legend { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
 }
-#pln-tab-panel .pln_donut_leg_item { display: flex; align-items: center; gap: 5px; font-size: 10.5px; color: rgb(51, 65, 85); cursor: pointer; min-width: 0px; border: 0px; background: transparent; padding: 1px 0px; text-align: left; font-family: inherit; }
-#pln-tab-panel .pln_donut_leg_item:hover { color: rgb(14, 75, 138); }
+#pln-tab-panel .pln_donut_leg_item { display: flex; align-items: center; gap: 5px; font-size: 10.5px; color: rgb(51, 65, 85); cursor: pointer; min-width: 0px; border: 0px; background: transparent; padding: 2px 4px; border-radius: 5px; text-align: left; font-family: inherit; transition: opacity 0.14s, background 0.14s, color 0.14s; }
+#pln-tab-panel .pln_donut_leg_item:hover, #pln-tab-panel .pln_donut_leg_item.hovered { color: rgb(14, 75, 138); background: rgb(239, 246, 255); font-weight: 700; }
+#pln-tab-panel .pln_donut_leg_item.hovered .pln_donut_leg_dot { transform: scale(1.35); }
+#pln-tab-panel .pln_donut_leg_item.dimmed { opacity: 0.26; }
 #pln-tab-panel .pln_donut_leg_item.muted { opacity: 0.35; text-decoration: line-through; }
-#pln-tab-panel .pln_donut_leg_dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+#pln-tab-panel .pln_donut_leg_item.muted.dimmed { opacity: 0.14; }
+#pln-tab-panel .pln_donut_leg_dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; transition: transform 0.14s; }
 #pln-tab-panel .pln_donut_leg_lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #pln-tab-panel .pln_donut_foot { display: flex; align-items: center; gap: 6px; margin-top: 10px; padding-top: 8px; border-top: 1px solid rgb(241, 245, 249); font-size: 11.5px; font-weight: 700; color: rgb(51, 65, 85); }
 #pln-tab-panel .pln_donut_foot_dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
@@ -487,13 +496,13 @@ body{margin:0;padding:16px;background:#f1f5f9}
               <div class="pln_donut_card">
                 <div class="pln_donut_head"><h3 class="pln_donut_title">Total KK Daftar per Kanal</h3><div class="pln_donut_icon pln_donut_icon_blue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div></div>
                 <div class="pln_donut_toolbar"><span class="pln_donut_count" id="pln_kanal_count">Kanal 0/0</span><button type="button" id="pln_kanal_all" class="pln_donut_act"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>Pilih semua</span></button><button type="button" id="pln_kanal_none" class="pln_donut_act"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg><span>Hapus pilihan</span></button></div>
-                <div class="pln_donut_body"><div class="pln_donut_canvas_wrap"><canvas id="pln_kanal_chart"></canvas><div class="pln_donut_center" id="pln_kanal_center">0</div></div><div class="pln_donut_legend" id="pln_kanal_legend"></div></div>
+                <div class="pln_donut_body"><div class="pln_donut_canvas_wrap"><canvas id="pln_kanal_chart"></canvas><div class="pln_donut_center" id="pln_kanal_center"><span class="pln_top_center_lbl" id="pln_kanal_center_lbl"></span><span class="pln_top_center_main" id="pln_kanal_center_main">0</span><span class="pln_top_center_sub" id="pln_kanal_center_sub"></span></div></div><div class="pln_donut_legend" id="pln_kanal_legend"></div></div>
                 <div class="pln_donut_foot"><span class="pln_donut_foot_dot" style="background:#60a5fa;"></span><span id="pln_kanal_foot_txt">Memuat cakupan...</span></div>
               </div>
               <div class="pln_donut_card">
                 <div class="pln_donut_head"><h3 class="pln_donut_title">Total Agen per Role</h3><div class="pln_donut_icon pln_donut_icon_amber" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div></div>
                 <div class="pln_donut_toolbar"><span class="pln_donut_count" id="pln_agent_role_count">Role 0/0</span><button type="button" id="pln_agent_role_all" class="pln_donut_act"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>Pilih semua</span></button><button type="button" id="pln_agent_role_none" class="pln_donut_act"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg><span>Hapus pilihan</span></button></div>
-                <div class="pln_donut_body"><div class="pln_donut_canvas_wrap"><canvas id="pln_agent_role_chart"></canvas><div class="pln_donut_center" id="pln_agent_role_center">0</div></div><div class="pln_donut_legend" id="pln_agent_role_legend"></div></div>
+                <div class="pln_donut_body"><div class="pln_donut_canvas_wrap"><canvas id="pln_agent_role_chart"></canvas><div class="pln_donut_center" id="pln_agent_role_center"><span class="pln_top_center_lbl" id="pln_agent_role_center_lbl"></span><span class="pln_top_center_main" id="pln_agent_role_center_main">0</span><span class="pln_top_center_sub" id="pln_agent_role_center_sub"></span></div></div><div class="pln_donut_legend" id="pln_agent_role_legend"></div></div>
                 <div class="pln_donut_foot"><span class="pln_donut_foot_dot" style="background:#facc15;"></span><span id="pln_agent_role_foot_txt">Memuat data agen aktif...</span></div>
               </div>
             </div>
@@ -802,7 +811,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
   var pln_aR={januari:0,jan:0,februari:1,feb:1,pebruari:1,maret:2,mar:2,april:3,apr:3,mei:4,may:4,juni:5,jun:5,juli:6,jul:6,agustus:7,agu:7,aug:7,september:8,sep:8,oktober:9,okt:9,oct:9,november:10,nov:10,nopember:10,desember:11,des:11,dec:11};
   var pln_4=["#2563EB","#F59E0B","#A855F7","#EAB308","#F87171","#EC4899","#06B6D4","#10B981","#84CC16","#65A30D","#EA580C","#FB923C","#0284C7","#7C3AED","#DB2777","#0D9488"];
   var pln_J=[["Posyandu","Agen Posyandu",["Agen Posyandu","Posyandu"]],"Asosiasi Desa","Babinsa","Bhabinkamtibmas","Kader Dasawisma","Karang Taruna","Kepala Desa/Lurah","Kepala Lingkungan/RT/RW","Lainnya","Mahasiswa","Masyarakat Umum","Operator Desa/SIKS-NG","Pegawai KUA","Pegawai Pemda (ASN/P3K/Camat)","Pegawai/ASN Pemerintah Pusat","Pendamping Desa","Pendamping PKH","Pendamping Rehsos","TKSK","Pendamping TKSK","Pendamsos (Pendamping Sosial)","Penghulu Agama","Penyuluh Keluarga Berencana (PKB)","Penyuluh Pertanian","Perangkat Desa/Kelurahan","Petugas BPS","Polri","PSM (Pendamping Sosial Masyarakat)","Puskesos","Self Service","SPPI","Tagana/Pordam",["Tim Pendamping Keluarga (TPK)","Tim Pendamping Keluarga (TPK)",["Tim Pendamping Keluarga (TPK)","Tim Pendamping Keluarga (TKP)"]],"Tim Sekolah Rakyat","TNI"].map(function(b){return typeof b=="string"?[b,b,[b]]:b});
-  var pln_f={_a:[],_b:0,_c:"ALL",sort:"persentase_desc",_d:!1,_e:!1,_f:!1,_g:null,_h:"ALL",_i:!1,_B:!1,catSort:"capaian_desc",showCapaian:!1,capaianSortCol:"_l",capaianSortDir:"desc",kanalHidden:{},agentRoleHidden:{},kanalChart:null,agentRoleChart:null,desilRows:[],desilCapHidden:{},desilPropHidden:{},desilCapHover:null,desilPropHover:null,desilCapChart:null,desilPropChart:null};
+  var pln_f={_a:[],_b:0,_c:"ALL",sort:"persentase_desc",_d:!1,_e:!1,_f:!1,_g:null,_h:"ALL",_i:!1,_B:!1,catSort:"capaian_desc",showCapaian:!1,capaianSortCol:"_l",capaianSortDir:"desc",kanalHidden:{},agentRoleHidden:{},kanalHover:null,agentRoleHover:null,kanalChart:null,agentRoleChart:null,desilRows:[],desilCapHidden:{},desilPropHidden:{},desilCapHover:null,desilPropHover:null,desilCapChart:null,desilPropChart:null};
   var PLN_ROLE_COLOR_MAP={"pendamping pkh":"#ea580c","masyarakat umum":"#854d0e","perangkat desa/kelurahan":"#c2410c","puskesos":"#10b981","operator desa/siks-ng":"#ec4899","kepala lingkungan/rt/rw":"#0f766e","agen posyandu":"#4d7c0f","pendamping tksk":"#0d9488","self service":"#2563eb","babinsa":"#be185d","asosiasi desa":"#db2777","psm (pendamping sosial masyarakat)":"#15803d","pegawai pemda (asn/p3k/camat)":"#f59e0b","bhabinkamtibmas":"#65a30d","pegawai/asn pemerintah pusat":"#0284c7","pendamping desa":"#7c3aed","lainnya":"#8b5cf6","karang taruna":"#059669","tksk":"#9333ea","kepala desa/lurah":"#ef4444","tni":"#b91c1c","polri":"#0f766e","tim pendamping keluarga (tpk)":"#3f6212","kader dasawisma":"#4338ca","pendamsos (pendamping sosial)":"#9333ea","penyuluh pertanian":"#0369a1","tagana/pordam":"#1d4ed8","petugas bps":"#991b1b","mahasiswa":"#f97316","sppi":"#0891b2","pegawai kua":"#a16207","penghulu agama":"#7e22ce","penyuluh keluarga berencana (pkb)":"#78350f","pendamping rehsos":"#047857","tim sekolah rakyat":"#1e40af"};
   function plnGetRoleColor(nm,idx){var k=pln_h(nm);return PLN_ROLE_COLOR_MAP[k]||pln_4[idx%pln_4.length]}
   function pln_ON(e,t,a){e&&e.addEventListener(t,a)}
@@ -840,14 +849,56 @@ body{margin:0;padding:16px;background:#f1f5f9}
     var active=opts.items.filter(function(it){return!opts.hiddenMap[it.key]});
     var sum=active.reduce(function(acc,it){return acc+it.count},0);
     pln_u(opts.countId).textContent=opts.countPrefix+" "+active.length+"/"+opts.items.length;
-    pln_u(opts.centerId).textContent=pln_g(sum);
     var leg=pln_u(opts.legendId);
     leg.innerHTML=opts.items.map(function(it){var m=!!opts.hiddenMap[it.key];return'<button type="button" class="pln_donut_leg_item'+(m?" muted":"")+'" data-rkey="'+pln_aE(it.key)+'" title="'+pln_aE(it.name)+": "+pln_g(it.count)+'"><span class="pln_donut_leg_dot" style="background:'+it.color+';"></span><span class="pln_donut_leg_lbl">'+pln_aE(it.name)+"</span></button>"}).join("");
-    leg.querySelectorAll("button.pln_donut_leg_item").forEach(function(btn){pln_ON(btn,"click",function(){var rk=btn.getAttribute("data-rkey")||"";rk&&(opts.hiddenMap[rk]=!opts.hiddenMap[rk],opts.onToggle())})});
+    leg.querySelectorAll("button.pln_donut_leg_item").forEach(function(btn){pln_ON(btn,"click",function(){var rk=btn.getAttribute("data-rkey")||"";if(!rk)return;opts.hiddenMap[rk]=!opts.hiddenMap[rk];opts.hiddenMap[rk]&&pln_f[opts.hoverKeyProp]===rk&&(pln_f[opts.hoverKeyProp]=null);opts.onToggle()})});
     var canvas=pln_u(opts.canvasId);if(!canvas)return;
     pln_f[opts.chartKey]&&pln_f[opts.chartKey].destroy();
-    var has=active.length>0&&sum>0;
-    pln_f[opts.chartKey]=new Chart(canvas.getContext("2d"),{type:"doughnut",data:{labels:has?active.map(function(it){return it.name}):["Kosong"],datasets:[{data:has?active.map(function(it){return it.count}):[1],backgroundColor:has?active.map(function(it){return it.color}):["#e2e8f0"],borderColor:"#ffffff",borderWidth:1.5,hoverOffset:3}]},options:{responsive:!0,maintainAspectRatio:!1,cutout:"66%",plugins:{legend:{display:!1},tooltip:{enabled:has,callbacks:{label:function(c){var val=Number(c.raw||0),pct=sum>0?val/sum*100:0;return" "+pln_g(val)+" ("+pln_l(pct,2)+")"}}}}}})
+    var has=active.length>0&&sum>0,setTopHover=null;
+    pln_f[opts.chartKey]=new Chart(canvas.getContext("2d"),{type:"doughnut",data:{labels:has?active.map(function(it){return it.name}):["Kosong"],datasets:[{data:has?active.map(function(it){return it.count}):[1],backgroundColor:has?active.map(function(it){return it.color}):["#e2e8f0"],borderColor:"#ffffff",borderWidth:1.5,hoverOffset:0}]},options:{responsive:!0,maintainAspectRatio:!1,cutout:"66%",layout:{padding:7},onHover:function(_e,els){if(!has){canvas.style.cursor="default";return}var idx=els&&els.length?els[0].index:-1,nk=idx>=0&&active[idx]?active[idx].key:null;canvas.style.cursor=nk?"pointer":"default";setTopHover&&setTopHover(nk)},plugins:{legend:{display:!1},tooltip:{enabled:has,callbacks:{label:function(c){var val=Number(c.raw||0),pct=sum>0?val/sum*100:0;return" "+pln_g(val)+" ("+pln_l(pct,2)+")"}}}}}});
+    function applyTopHover(nk){
+      pln_f[opts.hoverKeyProp]=nk;
+      var ch=pln_f[opts.chartKey];
+      if(ch&&has&&ch.data.datasets[0]){
+        var ds=ch.data.datasets[0];
+        ds.backgroundColor=active.map(function(it){return nk&&it.key!==nk?plnHexToRgba(it.color,0.2):it.color});
+        ds.borderColor=active.map(function(it){return nk&&it.key===nk?it.color:"#ffffff"});
+        ds.borderWidth=active.map(function(it){return nk&&it.key===nk?3:1.5});
+        ds.offset=active.map(function(it){return nk&&it.key===nk?6:0});
+        ch.update("none")
+      }
+      if(leg){
+        leg.querySelectorAll("button.pln_donut_leg_item").forEach(function(btn){
+          var rk=btn.getAttribute("data-rkey")||"";
+          btn.classList.toggle("hovered",!!nk&&rk===nk);
+          btn.classList.toggle("dimmed",!!nk&&rk!==nk)
+        })
+      }
+      var cWrap=pln_u(opts.centerId),cLbl=pln_u(opts.centerId+"_lbl"),cMain=pln_u(opts.centerId+"_main"),cSub=pln_u(opts.centerId+"_sub"),hi=null;
+      if(nk){for(var idx=0;idx<opts.items.length;idx++)if(opts.items[idx].key===nk){hi=opts.items[idx];break}}
+      if(hi){
+        var pct=sum>0&&!opts.hiddenMap[hi.key]?hi.count/sum*100:0;
+        cWrap&&cWrap.classList.add("is-hover");
+        if(cLbl){cLbl.textContent=hi.name;cLbl.style.color=hi.color}
+        cMain&&(cMain.textContent=pln_g(hi.count));
+        cSub&&(cSub.textContent=opts.hiddenMap[hi.key]?"Nonaktif":pln_l(pct,2))
+      }else{
+        cWrap&&cWrap.classList.remove("is-hover");
+        if(cLbl){cLbl.textContent="";cLbl.style.color=""}
+        cMain&&(cMain.textContent=pln_g(sum));
+        cSub&&(cSub.textContent="")
+      }
+    }
+    setTopHover=function(nk){if(pln_f[opts.hoverKeyProp]===nk)return;applyTopHover(nk)};
+    if(leg){
+      leg.querySelectorAll("button.pln_donut_leg_item").forEach(function(btn){
+        pln_ON(btn,"mouseenter",function(){var rk=btn.getAttribute("data-rkey")||"";rk&&setTopHover&&setTopHover(rk)})
+      });
+      leg.onmousemove=function(ev){var tgt=ev.target;if(!tgt||!tgt.closest||!tgt.closest("button.pln_donut_leg_item"))setTopHover&&setTopHover(null)};
+      leg.onmouseleave=function(){setTopHover&&setTopHover(null)}
+    }
+    canvas.onmouseleave=function(){setTopHover&&setTopHover(null)};
+    applyTopHover(pln_f[opts.hoverKeyProp]||null)
   }
   function pln_reconcileCounts(items,targetTotal){
     var rawSum=items.reduce(function(acc,it){return acc+it.count},0);
@@ -866,8 +917,8 @@ body{margin:0;padding:16px;background:#f1f5f9}
     var rawKItems=Object.keys(km).map(function(k){return km[k]}).sort(function(a,b){return b.count-a.count}).map(function(it,idx){return{key:it.key,name:it.name,count:it.count,color:plnGetRoleColor(it.name,idx)}});
     var kItems=pln_reconcileCounts(rawKItems,targetKK);
     function rK(){
-      if(!kItems.length){pln_u("pln_kanal_count").textContent="Kanal 0/0";pln_u("pln_kanal_center").textContent=pln_g(targetKK);pln_u("pln_kanal_foot_txt").textContent="Cakupan "+pln_l(targetPct)+" dari "+pln_g(targetDtsen)+" KK penduduk";return}
-      plnRenderDonutCard({canvasId:"pln_kanal_chart",centerId:"pln_kanal_center",legendId:"pln_kanal_legend",countId:"pln_kanal_count",countPrefix:"Kanal",chartKey:"kanalChart",items:kItems,hiddenMap:pln_f.kanalHidden,onToggle:rK});
+      if(!kItems.length){pln_u("pln_kanal_count").textContent="Kanal 0/0";pln_u("pln_kanal_center").classList.remove("is-hover");pln_u("pln_kanal_center_lbl").textContent="";pln_u("pln_kanal_center_main").textContent=pln_g(targetKK);pln_u("pln_kanal_center_sub").textContent="";pln_u("pln_kanal_foot_txt").textContent="Cakupan "+pln_l(targetPct)+" dari "+pln_g(targetDtsen)+" KK penduduk";return}
+      plnRenderDonutCard({canvasId:"pln_kanal_chart",centerId:"pln_kanal_center",legendId:"pln_kanal_legend",countId:"pln_kanal_count",countPrefix:"Kanal",chartKey:"kanalChart",hoverKeyProp:"kanalHover",items:kItems,hiddenMap:pln_f.kanalHidden,onToggle:rK});
       var selSum=kItems.filter(function(it){return!pln_f.kanalHidden[it.key]}).reduce(function(acc,it){return acc+it.count},0),pctD=targetDtsen>0?selSum/targetDtsen*100:0;
       pln_u("pln_kanal_foot_txt").textContent="Cakupan "+pln_l(pctD)+" dari "+pln_g(targetDtsen)+" KK penduduk"
     }
@@ -876,7 +927,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
     rawC.forEach(function(it){if(it.count<=0)return;var k=pln_h(it.name);if(!rm[k]){var dp=k==="agen posyandu"?"Agen Posyandu":k==="tim pendamping keluarga (tpk)"?"Tim Pendamping Keluarga (TPK)":it.name;rm[k]={key:k,name:dp,count:0}}rm[k].count+=it.count});
     var rItems=Object.keys(rm).map(function(k){return rm[k]}).sort(function(a,b){return b.count-a.count}).map(function(it,idx){return{key:it.key,name:it.name,count:it.count,color:plnGetRoleColor(it.name,idx)}});
     function rR(){
-      plnRenderDonutCard({canvasId:"pln_agent_role_chart",centerId:"pln_agent_role_center",legendId:"pln_agent_role_legend",countId:"pln_agent_role_count",countPrefix:"Role",chartKey:"agentRoleChart",items:rItems,hiddenMap:pln_f.agentRoleHidden,onToggle:rR});
+      plnRenderDonutCard({canvasId:"pln_agent_role_chart",centerId:"pln_agent_role_center",legendId:"pln_agent_role_legend",countId:"pln_agent_role_count",countPrefix:"Role",chartKey:"agentRoleChart",hoverKeyProp:"agentRoleHover",items:rItems,hiddenMap:pln_f.agentRoleHidden,onToggle:rR});
       var aTot=kecRow?kecRow.agen:s2.agen,aAkt=kecRow?kecRow._n:s2._n,aPct=aTot>0?aAkt/aTot*100:0;
       pln_u("pln_agent_role_foot_txt").textContent=pln_g(aAkt)+" agen aktif membantu mendaftar ("+pln_l(aPct)+")"
     }
@@ -1067,10 +1118,10 @@ body{margin:0;padding:16px;background:#f1f5f9}
   }
   window.pln_ensureLoaded=function(){pln_E();pln_f._B||pln_ar()};
   pln_ON(pln_u("pln_kec_select"),"change",function(e){pln_f._c=e.target.value;pln_f._a[pln_f._b]&&(pln_renderTopDonuts(),pln_O(pln_f._a[pln_f._b].rows),pln_renderCapaianTable())});
-  pln_ON(pln_u("pln_kanal_all"),"click",function(){pln_f.kanalHidden={};pln_renderTopDonuts()});
-  pln_ON(pln_u("pln_kanal_none"),"click",function(){pln_f._g&&pln_f._g.totals&&pln_f._g.totals.forEach(function(it){pln_f.kanalHidden[pln_h(it.name)]=!0});pln_renderTopDonuts()});
-  pln_ON(pln_u("pln_agent_role_all"),"click",function(){pln_f.agentRoleHidden={};pln_renderTopDonuts()});
-  pln_ON(pln_u("pln_agent_role_none"),"click",function(){var v2=pln_f._a[pln_f._b];if(v2){var kr=pln_f._c!=="ALL"?v2.rows.filter(function(r){return r._m===pln_f._c})[0]:null,rc=kr?kr.categories:v2.summary.cats;rc.forEach(function(it){pln_f.agentRoleHidden[pln_h(it.name)]=!0})}pln_renderTopDonuts()});
+  pln_ON(pln_u("pln_kanal_all"),"click",function(){pln_f.kanalHidden={};pln_f.kanalHover=null;pln_renderTopDonuts()});
+  pln_ON(pln_u("pln_kanal_none"),"click",function(){pln_f._g&&pln_f._g.totals&&pln_f._g.totals.forEach(function(it){pln_f.kanalHidden[pln_h(it.name)]=!0});pln_f.kanalHover=null;pln_renderTopDonuts()});
+  pln_ON(pln_u("pln_agent_role_all"),"click",function(){pln_f.agentRoleHidden={};pln_f.agentRoleHover=null;pln_renderTopDonuts()});
+  pln_ON(pln_u("pln_agent_role_none"),"click",function(){var v2=pln_f._a[pln_f._b];if(v2){var kr=pln_f._c!=="ALL"?v2.rows.filter(function(r){return r._m===pln_f._c})[0]:null,rc=kr?kr.categories:v2.summary.cats;rc.forEach(function(it){pln_f.agentRoleHidden[pln_h(it.name)]=!0})}pln_f.agentRoleHover=null;pln_renderTopDonuts()});
   pln_ON(pln_u("pln_desil_cap_all"),"click",function(){pln_f.desilCapHidden={};pln_f.desilCapHover=null;pln_renderDesilDonuts()});
   pln_ON(pln_u("pln_desil_cap_none"),"click",function(){pln_f.desilRows.forEach(function(it){pln_f.desilCapHidden[it.key]=!0});pln_f.desilCapHover=null;pln_renderDesilDonuts()});
   pln_ON(pln_u("pln_desil_prop_all"),"click",function(){pln_f.desilPropHidden={};pln_f.desilPropHover=null;pln_renderDesilDonuts()});
