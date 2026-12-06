@@ -167,7 +167,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
 #pln-tab-panel svg { display: inline-block; vertical-align: middle; flex-shrink: 0; }
 #pln-tab-panel .pln_1q { max-width: 1360px; margin: 0px auto; }
 #pln-tab-panel .pln_0U { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; color: rgb(14, 75, 138); text-transform: uppercase; }
-#pln-tab-panel .pln_1i { background: rgb(255, 255, 255); border: 1px solid rgb(226, 232, 240); border-radius: 12px; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+#pln-tab-panel .pln_1i { width: 100%; background: rgb(255, 255, 255); border: 1px solid rgb(226, 232, 240); border-radius: 12px; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
 #pln-tab-panel .pln_0T { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 #pln-tab-panel .pln_0O { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 8px; background: rgb(239, 246, 255); border: 1px solid rgb(191, 219, 254); font-size: 13px; font-weight: 700; color: rgb(15, 47, 87); }
 #pln-tab-panel .pln_0P { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -532,11 +532,11 @@ body{margin:0;padding:16px;background:#f1f5f9}
                 <div class="pln_0V"><img id="pln_banner_img" class="pln_banner_img" style="visibility:hidden;" alt="Ilustrasi Pendataan Perlinsos Kabupaten Cirebon" /><div class="pln_0Y"><div style="font-size:12px;font-weight:800;color:#0f2f57;">Digitalisasi Perlinsos Kab. Cirebon</div><div class="pln_04" style="margin-top:2px;">Bersama Agen Perlinsos mewujudkan data perlindungan sosial yang akurat dan tepat sasaran.</div></div></div>
               </div>
               <div class="pln_13">
-                <div class="pln_05"><div class="pln_0q"><div><h3 class="pln_0a">JUMLAH AGEN PER KATEGORI</h3><div class="pln_04" id="pln_cat_sub">Distribusi agen aktif</div></div><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><div style="display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;color:#475569;"><span class="pln_1s"><span style="width:10px;height:10px;border-radius:2px;background:#dc2626;display:inline-block;"></span>Capaian Agen Perlinsos</span><span class="pln_1s"><span style="width:10px;height:10px;border-radius:2px;background:#0e4b8a;display:inline-block;"></span>Jumlah Agen</span></div><select id="pln_cat_sort" class="pln_cat_sort_sel" aria-label="Urutkan Kategori Agen"><option value="capaian_desc" selected>Urutkan: Capaian Agen Perlinsos</option><option value="agen_desc">Urutkan: Jumlah Agen</option></select><button type="button" id="pln_toggle_cats" class="pln_0c">Lihat Semua Kategori</button></div></div><div id="pln_cat_bars" class="pln_1f"></div></div>
                 <div class="pln_1i">
                   <div class="pln_0T"><div class="pln_0O"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> <span>Periode Hari:</span> <span id="pln_periode_text">-</span></div><select id="pln_date_select" class="pln_0m" aria-label="Pilih Periode Hari"></select></div>
                   <div class="pln_0P"><select id="pln_kec_select" class="pln_0m" aria-label="Cari Kecamatan"><option value="ALL">Semua Kecamatan</option></select><select id="pln_sort_select" class="pln_0m" aria-label="Urutkan kecamatan"><option value="persentase_desc">Persentase Tertinggi</option><option value="persentase_asc">Persentase Terendah</option><option value="kkDaftar_desc">KK Daftar Terbanyak</option><option value="kkDtsen_desc">KK DTSEN Terbanyak</option><option value="kecamatan_asc">Nama Kecamatan (A-Z)</option></select><button type="button" id="pln_refresh_btn" class="pln_1u">Muat Ulang</button></div>
                 </div>
+                <div class="pln_05"><div class="pln_0q"><div><h3 class="pln_0a">JUMLAH AGEN PER KATEGORI</h3><div class="pln_04" id="pln_cat_sub">Distribusi agen aktif</div></div><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><div style="display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;color:#475569;"><span class="pln_1s"><span style="width:10px;height:10px;border-radius:2px;background:#dc2626;display:inline-block;"></span>Capaian Agen Perlinsos</span><span class="pln_1s"><span style="width:10px;height:10px;border-radius:2px;background:#0e4b8a;display:inline-block;"></span>Jumlah Agen</span></div><select id="pln_cat_sort" class="pln_cat_sort_sel" aria-label="Urutkan Kategori Agen"><option value="capaian_desc" selected>Urutkan: Capaian Agen Perlinsos</option><option value="agen_desc">Urutkan: Jumlah Agen</option></select><button type="button" id="pln_toggle_cats" class="pln_0c">Lihat Semua Kategori</button></div></div><div id="pln_cat_bars" class="pln_1f"></div></div>
                 <div class="pln_05"><div class="pln_0q"><div><h3 class="pln_0a">PROGRES PENDAFTARAN PER KECAMATAN</h3><div class="pln_04" id="pln_table_sub">Klik baris kecamatan untuk melihat detail</div></div><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:10px;font-weight:700;color:#334155;"><span class="pln_0o"><i style="background:#145c30"></i>&gt;=60%</span><span class="pln_0o"><i style="background:#1d8645"></i>50-59,9%</span><span class="pln_0o"><i style="background:#229b50"></i>45-49,9%</span><span class="pln_0o"><i style="background:#27b05b"></i>40-44,9%</span><span class="pln_0o"><i style="background:#dc2626"></i>&lt;40%</span></div></div><div id="pln_table_container"></div></div>
               </div>
             </div>
@@ -839,7 +839,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
   var pln_aR={januari:0,jan:0,februari:1,feb:1,pebruari:1,maret:2,mar:2,april:3,apr:3,mei:4,may:4,juni:5,jun:5,juli:6,jul:6,agustus:7,agu:7,aug:7,september:8,sep:8,oktober:9,okt:9,oct:9,november:10,nov:10,nopember:10,desember:11,des:11,dec:11};
   var pln_4=["#2563EB","#F59E0B","#A855F7","#EAB308","#F87171","#EC4899","#06B6D4","#10B981","#84CC16","#65A30D","#EA580C","#FB923C","#0284C7","#7C3AED","#DB2777","#0D9488"];
   var pln_J=[["Posyandu","Agen Posyandu",["Agen Posyandu","Posyandu"]],"Asosiasi Desa","Babinsa","Bhabinkamtibmas","Kader Dasawisma","Karang Taruna","Kepala Desa/Lurah","Kepala Lingkungan/RT/RW","Lainnya","Mahasiswa","Masyarakat Umum","Operator Desa/SIKS-NG","Pegawai KUA","Pegawai Pemda (ASN/P3K/Camat)","Pegawai/ASN Pemerintah Pusat","Pendamping Desa","Pendamping PKH","Pendamping Rehsos","TKSK","Pendamping TKSK","Pendamsos (Pendamping Sosial)","Penghulu Agama","Penyuluh Keluarga Berencana (PKB)","Penyuluh Pertanian","Perangkat Desa/Kelurahan","Petugas BPS","Polri","PSM (Pendamping Sosial Masyarakat)","Puskesos","Self Service","SPPI","Tagana/Pordam",["Tim Pendamping Keluarga (TPK)","Tim Pendamping Keluarga (TPK)",["Tim Pendamping Keluarga (TPK)","Tim Pendamping Keluarga (TKP)"]],"Tim Sekolah Rakyat","TNI"].map(function(b){return typeof b=="string"?[b,b,[b]]:b});
-  var pln_f={_a:[],_b:0,_c:"ALL",sort:"persentase_desc",_d:!1,_e:!1,historyShowAll:!1,historySortCol:"ts",historySortDir:"desc",_f:!1,_g:null,_h:"ALL",_i:!1,_B:!1,catSort:"capaian_desc",showCapaian:!1,capaianSortCol:"_l",capaianSortDir:"desc",kanalHidden:{},agentRoleHidden:{},kanalHover:null,agentRoleHover:null,kanalChart:null,agentRoleChart:null,desilRows:[],desilCapHidden:{},desilPropHidden:{},desilCapHover:null,desilPropHover:null,desilCapChart:null,desilPropChart:null};
+  var pln_f={_a:[],dataSnapshots:[],_b:0,_c:"ALL",sort:"persentase_desc",_d:!1,_e:!1,historyShowAll:!1,historySortCol:"ts",historySortDir:"desc",_f:!1,_g:null,_h:"ALL",_i:!1,_B:!1,catSort:"capaian_desc",showCapaian:!1,capaianSortCol:"_l",capaianSortDir:"desc",kanalHidden:{},agentRoleHidden:{},kanalHover:null,agentRoleHover:null,kanalChart:null,agentRoleChart:null,desilRows:[],desilCapHidden:{},desilPropHidden:{},desilCapHover:null,desilPropHover:null,desilCapChart:null,desilPropChart:null};
   var PLN_ROLE_COLOR_MAP={"pendamping pkh":"#ea580c","masyarakat umum":"#854d0e","perangkat desa/kelurahan":"#c2410c","puskesos":"#10b981","operator desa/siks-ng":"#ec4899","kepala lingkungan/rt/rw":"#0f766e","agen posyandu":"#4d7c0f","pendamping tksk":"#0d9488","self service":"#2563eb","babinsa":"#be185d","asosiasi desa":"#db2777","psm (pendamping sosial masyarakat)":"#15803d","pegawai pemda (asn/p3k/camat)":"#f59e0b","bhabinkamtibmas":"#65a30d","pegawai/asn pemerintah pusat":"#0284c7","pendamping desa":"#7c3aed","lainnya":"#8b5cf6","karang taruna":"#059669","tksk":"#9333ea","kepala desa/lurah":"#ef4444","tni":"#b91c1c","polri":"#0f766e","tim pendamping keluarga (tpk)":"#3f6212","kader dasawisma":"#4338ca","pendamsos (pendamping sosial)":"#9333ea","penyuluh pertanian":"#0369a1","tagana/pordam":"#1d4ed8","petugas bps":"#991b1b","mahasiswa":"#f97316","sppi":"#0891b2","pegawai kua":"#a16207","penghulu agama":"#7e22ce","penyuluh keluarga berencana (pkb)":"#78350f","pendamping rehsos":"#047857","tim sekolah rakyat":"#1e40af"};
   function plnGetRoleColor(nm,idx){var k=pln_h(nm);return PLN_ROLE_COLOR_MAP[k]||pln_4[idx%pln_4.length]}
   function pln_ON(e,t,a){e&&e.addEventListener(t,a)}
@@ -857,19 +857,48 @@ body{margin:0;padding:16px;background:#f1f5f9}
     Q===-1&&(Q=52);for(var aH=[],i2=16;i2<X.length;i2++)if(i2!==Q){var aM=(X[i2]&&X[i2].label||"").trim();!aM||/^(total\s*agent?|hari\/tanggal|tanggal)$/i.test(aM)||aH.push({idx:i2,name:aM})}
     var p6={};(ai.rows||[]).forEach(function(r2){var c=r2.c||[],br=pln_ag(c[0]);if(br){var up=br.toUpperCase();if(!(up==="JUMLAH"||up==="TOTAL")){var Y=pln_ag(c[Q])||"Tanggal Tidak Diketahui",au=pln_o(c[1]),aj=pln_o(c[13]),bB=aH.map(function(cc){return{name:cc.name,count:pln_o(c[cc.idx])}});p6[Y]||(p6[Y]=[]);p6[Y].push({_m:br,_j:au,_z:pln_o(c[2]),_t:pln_o(c[3]),_u:pln_o(c[4]),_v:pln_o(c[5]),_A:pln_o(c[6]),_w:pln_o(c[7]),_x:pln_o(c[8]),_y:pln_o(c[9]),agen:pln_o(c[10]),_n:pln_o(c[11]),_o:pln_o(c[12]),_k:aj,_l:aj>0?au/aj*100:0,rt:pln_o(c[15]),_r:Y,categories:bB})}}});
     var bC=Object.keys(p6).map(function(k){return{_r:k,ts:pln_5(k),rows:p6[k]}}).sort(function(a,b){return a.ts-b.ts});
-    pln_f._a=bC.map(function(v2,ae){var bo=ae>0?bC[ae-1]:null,s2={agen:0,_n:0,_o:0,_j:0,_k:0,bpntD:0,bpntL:0,bpntT:0,bpntV:0,pkhD:0,pkhL:0,pkhT:0,pkhV:0,rt:0,catMap:{}};v2.rows.forEach(function(r2){s2.agen+=r2.agen;s2._n+=r2._n;s2._o+=r2._o;s2._j+=r2._j;s2._k+=r2._k;s2.rt+=r2.rt;s2.bpntD+=r2._z;s2.bpntL+=r2._t;s2.bpntT+=r2._u;s2.bpntV+=r2._v;s2.pkhD+=r2._A;s2.pkhL+=r2._w;s2.pkhT+=r2._x;s2.pkhV+=r2._y;r2.categories.forEach(function(ct){s2.catMap[ct.name]=(s2.catMap[ct.name]||0)+ct.count})});s2.pct=s2._k>0?s2._j/s2._k*100:0;s2.agenAktifPct=s2.agen>0?s2._n/s2.agen*100:0;s2._p=null;s2._q=null;s2.deltaViaAgen=null;if(bo){var pk=0,pd=0,bD=0;bo.rows.forEach(function(r2){pk+=r2._j;pd+=r2._k;bD+=r2._o});var bE=pd>0?pk/pd*100:0;s2._p=s2._j-pk;s2._q=s2.pct-bE;s2.deltaViaAgen=s2._o-bD}s2.cats=Object.keys(s2.catMap).map(function(k){return{name:k,count:s2.catMap[k]}}).filter(function(c){return c.count>0}).sort(function(a,b){return b.count-a.count});return{_r:v2._r,ts:v2.ts,rows:v2.rows,summary:s2}}).reverse();
-    pln_f._b=0;pln_f._c="ALL";pln_0();pln_az()
+    var vDt=bC.filter(function(sp){return sp.ts>0});if(vDt.length>0)bC=vDt;
+    pln_f.dataSnapshots=bC;pln_rebuildSnapshots()
+  }
+  function pln_buildSnapSummary(rows){
+    var s2={agen:0,_n:0,_o:0,_j:0,_k:0,bpntD:0,bpntL:0,bpntT:0,bpntV:0,pkhD:0,pkhL:0,pkhT:0,pkhV:0,rt:0,catMap:{}};
+    rows.forEach(function(r2){s2.agen+=r2.agen;s2._n+=r2._n;s2._o+=r2._o;s2._j+=r2._j;s2._k+=r2._k;s2.rt+=r2.rt;s2.bpntD+=r2._z;s2.bpntL+=r2._t;s2.bpntT+=r2._u;s2.bpntV+=r2._v;s2.pkhD+=r2._A;s2.pkhL+=r2._w;s2.pkhT+=r2._x;s2.pkhV+=r2._y;r2.categories.forEach(function(ct){s2.catMap[ct.name]=(s2.catMap[ct.name]||0)+ct.count})});
+    s2.pct=s2._k>0?s2._j/s2._k*100:0;s2.agenAktifPct=s2.agen>0?s2._n/s2.agen*100:0;s2._p=null;s2._q=null;s2.deltaViaAgen=null;
+    s2.cats=Object.keys(s2.catMap).map(function(k){return{name:k,count:s2.catMap[k]}}).filter(function(c){return c.count>0}).sort(function(a,b){return b.count-a.count});
+    return s2;
+  }
+  function pln_rebuildSnapshots(){
+    var dataSnaps=pln_f.dataSnapshots||[];if(!dataSnaps.length)return;
+    var prevSnap=pln_f._a&&pln_f._a[pln_f._b]?pln_f._a[pln_f._b]:null,prevTs=prevSnap?prevSnap.ts:null;
+    var baseRaw=dataSnaps[dataSnaps.length-1];
+    dataSnaps.forEach(function(sp){if(sp.rows.length>baseRaw.rows.length||(sp.rows.length===baseRaw.rows.length&&sp.ts>baseRaw.ts))baseRaw=sp});
+    var minComplete=Math.max(1,Math.floor(baseRaw.rows.length*0.5)),timelineAsc=[];
+    dataSnaps.forEach(function(sp){if(sp.rows.length>=minComplete)timelineAsc.push({_r:sp._r,ts:sp.ts,rows:sp.rows,summary:pln_buildSnapSummary(sp.rows)})});
+    timelineAsc.sort(function(a,b){return a.ts-b.ts});
+    for(var idx=0;idx<timelineAsc.length;idx++){
+      var cur=timelineAsc[idx];
+      if(idx>0){var prev=timelineAsc[idx-1];cur.summary._p=cur.summary._j-prev.summary._j;cur.summary._q=cur.summary.pct-prev.summary.pct;cur.summary.deltaViaAgen=cur.summary._o-prev.summary._o}
+      else{cur.summary._p=null;cur.summary._q=null;cur.summary.deltaViaAgen=null}
+    }
+    pln_f._a=timelineAsc.reverse();
+    var nextIdx=0;
+    if(prevTs!==null){for(var fi=0;fi<pln_f._a.length;fi++)if(pln_f._a[fi].ts===prevTs){nextIdx=fi;break}}
+    pln_f._b=nextIdx;
+    if(pln_f._c!=="ALL"&&pln_f._a[pln_f._b]&&!pln_f._a[pln_f._b].rows.some(function(r){return r._m===pln_f._c}))pln_f._c="ALL";
+    pln_0();pln_az()
   }
   function pln_7(ai){
     for(var X=ai.cols||[],G=[],totCol=-1,i2=1;i2<X.length;i2++){var aM=(X[i2]&&X[i2].label||"").trim();if(!aM)continue;aM.toUpperCase()==="TOTAL"?totCol=i2:G.push({idx:i2,name:aM})}
-    var p1={};G.forEach(function(rc){p1[rc.name]=0});var p2=[],ac=0,lastTs=0,sm=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
-    (ai.rows||[]).forEach(function(r2){var c=r2.c||[],bF=c[0]&&c[0].v?String(c[0].v):"",Y=pln_ag(c[0]),upY=Y.toUpperCase();if(upY==="TOTAL"||upY==="JUMLAH")return;var aS={},aA=0;G.forEach(function(rc){var bs=pln_o(c[rc.idx]);aS[rc.name]=bs;aA+=bs});var sTot=totCol>=0?pln_o(c[totCol]):aA;if(!Y&&aA===0&&sTot===0)return;var rTs=Y?pln_5(bF||Y):0;if(!rTs)rTs=lastTs?lastTs+86400000:Date.UTC(2026,9,1);lastTs=rTs;var rLbl=Y;if(!rLbl){var dObj=new Date(rTs),dd=String(dObj.getUTCDate()).padStart(2,"0"),mm=sm[dObj.getUTCMonth()]||"Okt";rLbl=dd+" "+mm+" "+dObj.getUTCFullYear()}G.forEach(function(rc){p1[rc.name]+=aS[rc.name]});ac+=aA;p2.push({_r:rLbl,ts:rTs,counts:aS,total:aA,sheetTotal:sTot})});
+    var p1={};G.forEach(function(rc){p1[rc.name]=0});var rawR=[],ac=0,sm=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
+    (ai.rows||[]).forEach(function(r2){var c=r2.c||[],bF=c[0]&&c[0].v?String(c[0].v):"",Y=pln_ag(c[0]),upY=Y.toUpperCase();if(upY==="TOTAL"||upY==="JUMLAH")return;var aS={},aA=0;G.forEach(function(rc){var bs=pln_o(c[rc.idx]);aS[rc.name]=bs;aA+=bs});var sTot=totCol>=0?pln_o(c[totCol]):aA;if(!Y&&aA===0&&sTot===0)return;var rTs=Y?pln_5(bF||Y):0;rawR.push({rawLbl:Y,ts:rTs,counts:aS,total:aA,sheetTotal:sTot})});
+    for(var ri=0;ri<rawR.length;ri++){if(rawR[ri].ts)continue;var end=ri;while(end+1<rawR.length&&!rawR[end+1].ts)end++;var prevTs=ri>0?rawR[ri-1].ts:0,nextTs=end+1<rawR.length?rawR[end+1].ts:0;if(nextTs){for(var k=end;k>=ri;k--)rawR[k].ts=nextTs-(end-k+1)*86400000}else{var anc=prevTs||Date.UTC(2026,9,1)-86400000;for(var k2=ri;k2<=end;k2++)rawR[k2].ts=anc+(k2-ri+1)*86400000}ri=end}
+    var p2=rawR.map(function(rr){var rLbl=rr.rawLbl;if(!rLbl){var dObj=new Date(rr.ts),dd=String(dObj.getUTCDate()).padStart(2,"0"),mm=sm[dObj.getUTCMonth()]||"Okt";rLbl=dd+" "+mm+" "+dObj.getUTCFullYear()}G.forEach(function(rc){p1[rc.name]+=rr.counts[rc.name]});ac+=rr.total;return{_r:rLbl,ts:rr.ts,counts:rr.counts,total:rr.total,sheetTotal:rr.sheetTotal}});
     p2.sort(function(a,b){return b.ts-a.ts});var bk=G.map(function(rc){return{name:rc.name,count:p1[rc.name]}}).sort(function(a,b){return b.count-a.count});
     pln_f._g={roles:G.map(function(r2){return r2.name}),totals:bk,_s:ac,dailyRows:p2};
     var a8=pln_u("pln_role_filter");a8.innerHTML='<option value="ALL">Semua Agen</option>';var ad={};
     pln_J.forEach(function(ak){ad[ak[1].toLowerCase()]=!0;var p3=document.createElement("option");p3.value=ak[1];p3.textContent=ak[0];a8.appendChild(p3)});
     G.forEach(function(rc){if(!ad[rc.name.toLowerCase()]){var p3=document.createElement("option");p3.value=rc.name;p3.textContent=rc.name;a8.appendChild(p3)}});
-    pln_q();pln_R();pln_f._a[pln_f._b]&&pln_A(pln_getActiveSummary(pln_f._a[pln_f._b]));pln_renderTopDonuts()
+    if(pln_f.dataSnapshots&&pln_f.dataSnapshots.length){pln_rebuildSnapshots()}else{pln_q();pln_R()}
   }
   function pln_0(){var a9=pln_u("pln_date_select");a9.innerHTML="";pln_f._a.forEach(function(v2,i2){var p3=document.createElement("option");p3.value=String(i2);p3.textContent=(i2===0?"Terbaru - ":i2===pln_f._a.length-1?"Awal - ":"")+v2._r;a9.appendChild(p3)});a9.value=String(pln_f._b);pln_z()}
   function pln_z(){var v2=pln_f._a[pln_f._b],aT=pln_u("pln_kec_select");if(!v2||!aT)return;var ba=v2.rows.map(function(r2){return r2._m}).sort(function(a,b){return a.localeCompare(b,"id")});aT.innerHTML='<option value="ALL">Semua Kecamatan ('+ba.length+")</option>";ba.forEach(function(nm){var p3=document.createElement("option");p3.value=nm;p3.textContent="Kecamatan "+nm;aT.appendChild(p3)});aT.value=pln_f._c}
@@ -942,9 +971,9 @@ body{margin:0;padding:16px;background:#f1f5f9}
     var vals=pln_reconcileValues(items.map(function(it){return it.count}),targetTotal);
     return items.map(function(it,idx){return{key:it.key,name:it.name,count:vals[idx],color:it.color}}).sort(function(x1,x2){return x2.count-x1.count});
   }
-  function pln_getKanalItems(v2,targetKK){
+  function pln_getKanalItems(v2,targetKK,exclSelf){
     var km={};
-    if(pln_f._g){if(pln_f._b===0||!v2||!v2.ts){pln_f._g.totals&&pln_f._g.totals.forEach(function(it){var k=pln_h(it.name);if(!km[k]){var dp=k==="agen posyandu"?"Agen Posyandu":k==="tim pendamping keluarga (tpk)"?"Tim Pendamping Keluarga (TPK)":it.name;km[k]={key:k,name:dp,count:0}}km[k].count+=it.count})}else{pln_f._g.dailyRows&&pln_f._g.dailyRows.forEach(function(dr){if(dr.ts>0&&dr.ts>v2.ts)return;pln_f._g.roles&&pln_f._g.roles.forEach(function(rName){var k=pln_h(rName);if(!km[k]){var dp=k==="agen posyandu"?"Agen Posyandu":k==="tim pendamping keluarga (tpk)"?"Tim Pendamping Keluarga (TPK)":rName;km[k]={key:k,name:dp,count:0}}km[k].count+=dr.counts[rName]||0})})}}
+    if(pln_f._g){var allD=pln_f._g.dailyRows||[],filtD=v2&&v2.ts?allD.filter(function(dr){return dr.ts<=0||dr.ts<=v2.ts}):allD,rowsU=filtD.length?filtD:allD;if(rowsU.length){rowsU.forEach(function(dr){pln_f._g.roles&&pln_f._g.roles.forEach(function(rName){var k=pln_h(rName);if(exclSelf&&k==="self service")return;if(!km[k]){var dp=k==="agen posyandu"?"Agen Posyandu":k==="tim pendamping keluarga (tpk)"?"Tim Pendamping Keluarga (TPK)":rName;km[k]={key:k,name:dp,count:0}}km[k].count+=dr.counts[rName]||0})})}else{pln_f._g.totals&&pln_f._g.totals.forEach(function(it){var k=pln_h(it.name);if(exclSelf&&k==="self service")return;if(!km[k]){var dp=k==="agen posyandu"?"Agen Posyandu":k==="tim pendamping keluarga (tpk)"?"Tim Pendamping Keluarga (TPK)":it.name;km[k]={key:k,name:dp,count:0}}km[k].count+=it.count})}}
     var rawKItems=Object.keys(km).map(function(k){return km[k]}).sort(function(a,b){return b.count-a.count}).map(function(it,idx){return{key:it.key,name:it.name,count:it.count,color:plnGetRoleColor(it.name,idx)}});
     return pln_reconcileCounts(rawKItems,targetKK);
   }
@@ -986,11 +1015,12 @@ body{margin:0;padding:16px;background:#f1f5f9}
     if(!pln_f.desilRows.length||!pln_f._a.length){wrap.style.display="none";return}
     wrap.style.display="grid";
     var v2d=pln_f._a[pln_f._b],kecRowD=pln_f._c!=="ALL"&&v2d?v2d.rows.filter(function(r){return r._m===pln_f._c})[0]:null;
+    var desilScope=kecRowD?{_k:kecRowD._k,_j:kecRowD._j,prefix:"Kec. "+kecRowD._m+" \xB7 "}:pln_f._b>0&&v2d?{_k:v2d.summary._k,_j:v2d.summary._j,prefix:v2d._r+" \xB7 "}:null;
     var itemsCap=pln_f.desilRows.slice();
-    if(kecRowD&&itemsCap.length){
-      var recDt=pln_reconcileValues(itemsCap.map(function(it){return it.dtsen}),kecRowD._k);
-      var recDf=pln_reconcileValues(itemsCap.map(function(it){return it.daftar}),kecRowD._j);
-      var kecDfTot=kecRowD._j||0;
+    if(desilScope&&itemsCap.length){
+      var recDt=pln_reconcileValues(itemsCap.map(function(it){return it.dtsen}),desilScope._k);
+      var recDf=pln_reconcileValues(itemsCap.map(function(it){return it.daftar}),desilScope._j);
+      var kecDfTot=desilScope._j||0;
       itemsCap=itemsCap.map(function(it,idx){var dv=recDt[idx],rv=recDf[idx];return{key:it.key,name:it.name,order:it.order,dtsen:dv,daftar:rv,pctPerDesil:dv>0?rv/dv*100:0,pctJmlDaftar:kecDfTot>0?rv/kecDfTot*100:0,color:it.color}});
     }
     var itemsProp=itemsCap.slice();
@@ -1040,7 +1070,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
     }
     var activeCap=itemsCap.filter(function(it){return!pln_f.desilCapHidden[it.key]}),capDt=activeCap.reduce(function(acc,it){return acc+it.dtsen},0),capDf=activeCap.reduce(function(acc,it){return acc+it.daftar},0),capPct=capDt>0?capDf/capDt*100:0;
     pln_u("pln_desil_cap_count").textContent="Desil "+activeCap.length+"/"+itemsCap.length;
-    pln_u("pln_desil_cap_foot_txt").textContent=(kecRowD?"Kec. "+kecRowD._m+" \xB7 ":"")+"Cakupan "+pln_l(capPct)+" ("+pln_g(capDf)+" KK Daftar dari "+pln_g(capDt)+" KK DTSEN)";
+    pln_u("pln_desil_cap_foot_txt").textContent=(desilScope?desilScope.prefix:"")+"Cakupan "+pln_l(capPct)+" ("+pln_g(capDf)+" KK Daftar dari "+pln_g(capDt)+" KK DTSEN)";
     var capTb=pln_u("pln_desil_cap_tbody");
     if(capTb){
       capTb.innerHTML=itemsCap.map(function(it){var m=!!pln_f.desilCapHidden[it.key];return'<tr class="pln_desil_row'+(m?" muted":"")+'" data-dkey="'+pln_aE(it.key)+'"><td><span class="pln_desil_lbl_cell"><span class="pln_desil_dot" style="background:'+it.color+';"></span><span>'+pln_aE(it.name)+'</span></span></td><td class="pln_desil_dtsen">'+pln_g(it.dtsen)+'</td><td class="pln_desil_daftar">'+pln_g(it.daftar)+'</td><td class="pln_desil_pct_blue">'+pln_l(it.pctPerDesil)+"</td></tr>"}).join("");
@@ -1051,7 +1081,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
     setCapHover=setupHoverController({hoverProp:"desilCapHover",chartProp:"desilCapChart",allItems:itemsCap,activeItems:activeCap,hasData:hasCap,tbody:capTb,canvas:capCv,centerWrapId:"pln_desil_cap_center_wrap",centerLblId:"pln_desil_cap_center_lbl",centerMainId:"pln_desil_cap_center_pct",centerSubId:"pln_desil_cap_center_sub",defaultMain:pln_l(capPct),defaultSub:pln_g(capDf),formatHoverCenter:function(it){return{main:pln_l(it.pctPerDesil),sub:pln_g(it.daftar)+" KK"}}});
     var activeProp=itemsProp.filter(function(it){return!pln_f.desilPropHidden[it.key]}),propDf=activeProp.reduce(function(acc,it){return acc+it.daftar},0),propPct=totAllDf>0?propDf/totAllDf*100:0;
     pln_u("pln_desil_prop_count").textContent="Desil "+activeProp.length+"/"+itemsProp.length;
-    pln_u("pln_desil_prop_foot_txt").textContent=(kecRowD?"Kec. "+kecRowD._m+" \xB7 ":"")+pln_g(propDf)+" KK Daftar ("+pln_l(propPct)+" dari "+pln_g(totAllDf)+" Total Daftar \xB7 "+pln_g(totAllDt)+" KK DTSEN)";
+    pln_u("pln_desil_prop_foot_txt").textContent=(desilScope?desilScope.prefix:"")+pln_g(propDf)+" KK Daftar ("+pln_l(propPct)+" dari "+pln_g(totAllDf)+" Total Daftar \xB7 "+pln_g(totAllDt)+" KK DTSEN)";
     var propTb=pln_u("pln_desil_prop_tbody");
     if(propTb){
       propTb.innerHTML=itemsProp.map(function(it){var m=!!pln_f.desilPropHidden[it.key];return'<tr class="pln_desil_row'+(m?" muted":"")+'" data-dkey="'+pln_aE(it.key)+'"><td><span class="pln_desil_lbl_cell"><span class="pln_desil_dot" style="background:'+it.color+';"></span><span>'+pln_aE(it.name)+'</span></span></td><td class="pln_desil_dtsen">'+pln_g(it.dtsen)+'</td><td class="pln_desil_daftar">'+pln_g(it.daftar)+'</td><td class="pln_desil_pct_red">'+pln_l(it.pctJmlDaftar)+"</td></tr>"}).join("");
@@ -1085,10 +1115,10 @@ body{margin:0;padding:16px;background:#f1f5f9}
   }
   function pln_R(){
     var bW=pln_u("pln_history_section"),rd=pln_f._g;if(!bW||!rd||!rd.dailyRows||!rd.dailyRows.length)return;bW.style.display="block";
-    var roles=rd.roles||[],v2=pln_f._a[pln_f._b],kecRow=pln_f._c!=="ALL"&&v2?v2.rows.filter(function(r){return r._m===pln_f._c})[0]:null,allDaily=rd.dailyRows;
+    var roles=rd.roles||[],v2=pln_f._a[pln_f._b],kecRow=pln_f._c!=="ALL"&&v2?v2.rows.filter(function(r){return r._m===pln_f._c})[0]:null,sDaily=v2&&v2.ts?rd.dailyRows.filter(function(dr){return dr.ts<=0||dr.ts<=v2.ts}):rd.dailyRows,allDaily=sDaily.length?sDaily:rd.dailyRows;
     if(kecRow&&v2){
       var kabKK=v2.summary._j||1;
-      allDaily=rd.dailyRows.map(function(dr){
+      allDaily=allDaily.map(function(dr){
         var snap=pln_f._a.filter(function(sp){return(sp.ts&&dr.ts&&sp.ts===dr.ts)||sp._r===dr._r})[0];
         var snapKec=snap?snap.rows.filter(function(r){return r._m===pln_f._c})[0]:null;
         var dayTot=dr.sheetTotal!==void 0?dr.sheetTotal:dr.total||0;
@@ -1119,9 +1149,9 @@ body{margin:0;padding:16px;background:#f1f5f9}
   }
   function pln_h(bb){var am=String(bb||"").trim().toLowerCase();return am==="posyandu"||am==="agen posyandu"?"agen posyandu":am==="tim pendamping keluarga (tkp)"||am==="tim pendamping keluarga (tpk)"?"tim pendamping keluarga (tpk)":am}
   function pln_A(s2){
-    var Z="Pegawai Pemda (ASN/P3K/Camat)",L=pln_h(Z),aI=9,B={},rd=pln_f._g,v2=pln_f._a[pln_f._b],useKecCap=!!(s2.isKec&&v2),kecCapItems=useKecCap&&rd?pln_getKanalItems(v2,s2._j):null,y2=useKecCap&&rd?s2._j:rd?rd._s:0;
-    if(kecCapItems){kecCapItems.forEach(function(it){var k=pln_h(it.name);B[k]||(B[k]={name:it.name,count:0});B[k].count+=it.count})}
-    else{rd&&rd.totals&&rd.totals.forEach(function(r2){var k=pln_h(r2.name);B[k]||(B[k]={name:r2.name,count:0});B[k].count+=r2.count})}
+    var Z="Pegawai Pemda (ASN/P3K/Camat)",L=pln_h(Z),aI=9,B={},rd=pln_f._g,v2=pln_f._a[pln_f._b],y2=s2._o||0,agentCapItems=rd&&v2?pln_getKanalItems(v2,y2,!0):null;
+    if(agentCapItems){agentCapItems.forEach(function(it){var k=pln_h(it.name);B[k]||(B[k]={name:it.name,count:0});B[k].count+=it.count})}
+    else{rd&&rd.totals&&rd.totals.forEach(function(r2){var k=pln_h(r2.name);if(k==="self service")return;B[k]||(B[k]={name:r2.name,count:0});B[k].count+=r2.count})}
     var T={},U=[];
     s2.cats.forEach(function(c){var k=pln_h(c.name);if(T[k]){for(var m2=0;m2<U.length;m2++)if(pln_h(U[m2].name)===k){U[m2].count+=c.count;break}return}T[k]=!0;U.push({name:c.name,count:c.count,_C:B[k]?B[k].count:0})});
     rd&&Object.keys(B).forEach(function(k){!T[k]&&B[k].count>0&&(T[k]=!0,U.push({name:B[k].name,count:0,_C:B[k].count}))});
@@ -1131,7 +1161,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
     pln_f._d?ao=H>=0?C:C.concat([an]):H>=0&&H<aI-1?ao=C.slice(0,aI):ao=C.slice(0,aI-1).concat([an]);
     var aw={};ao.forEach(function(ak){aw[pln_h(ak.name)]=!0});
     var aU=pln_f._d?[]:C.filter(function(ak){return!aw[pln_h(ak.name)]}),S=aU.reduce(function(a,b){return a+b.count},0),F=aU.reduce(function(a,b){return a+b._C},0),aV=Math.max(1,S,Math.max.apply(null,ao.map(function(x2){return x2.count}).concat([1]))),aW=Math.max(1,F,Math.max.apply(null,ao.map(function(x2){return x2._C}).concat([1])));
-    pln_u("pln_cat_sub").textContent=(s2.isKec?"Kec. "+s2.kecName+" \xB7 ":"")+"Distribusi "+pln_g(s2.agen)+" agen pada "+C.length+" kategori"+(rd?" \xB7 Total Capaian Role Agen: "+pln_g(y2):"");
+    pln_u("pln_cat_sub").textContent=(s2.isKec?"Kec. "+s2.kecName+" \xB7 ":"")+"Distribusi "+pln_g(s2.agen)+" agen pada "+C.length+" kategori aktif \xB7 Total Capaian Agen: "+pln_g(y2);
     var bH=pln_u("pln_toggle_cats");bH.style.display=C.length>aI?"inline-block":"none";bH.textContent=pln_f._d?"Ringkas Top "+aI:"Lihat Semua ("+C.length+")";
     var bp=ao.map(function(c){var aJ=pln_h(c.name)===L,w2=c.count>0?Math.max(1.5,c.count/aV*100):0,bI=s2.agen>0?c.count/s2.agen*100:0,cw=rd&&c._C>0?Math.max(1.5,c._C/aW*100):0,bJ=y2>0?c._C/y2*100:0,a0=aJ?' style="color:#0e4b8a;font-weight:700;"':"",a1=aJ?"background:#0284c7;":"",aK=rd?pln_g(c._C)+' <small style="color:#f87171;font-weight:500;">('+pln_l(bJ,1)+")</small>":'<small style="color:#94a3b8;font-weight:500;">Memuat...</small>';return'<div class="pln_0r"><div class="pln_0i"'+a0+' title="'+pln_aE(c.name)+'">'+pln_aE(c.name)+'</div><div class="pln_0G"><div class="pln_0d"><div class="pln_0l"><div class="pln_07" style="width:'+cw+'%;background:#dc2626;"></div></div><div class="pln_0w">'+aK+'</div></div><div class="pln_0d"><div class="pln_0s"><div class="pln_07" style="width:'+w2+"%;"+a1+'"></div></div><div class="pln_0A">'+pln_g(c.count)+' <small class="pln_1h">('+pln_l(bI,1)+")</small></div></div></div></div>"}).join("");
     if(aU.length){var rw=S>0?Math.max(1.5,S/aV*100):0,bK=s2.agen>0?S/s2.agen*100:0,bY=rd&&F>0?Math.max(1.5,F/aW*100):0,bw=y2>0?F/y2*100:0,a2=rd?pln_g(F)+' <small style="color:#f87171;font-weight:500;">('+pln_l(bw,1)+")</small>":'<small style="color:#94a3b8;font-weight:500;">Memuat...</small>';bp+='<div class="pln_0r" style="padding-top:6px;border-top:1px solid #f1f5f9;"><div class="pln_0i"><strong>+ '+aU.length+' Kategori Lainnya</strong></div><div class="pln_0G"><div class="pln_0d"><div class="pln_0l"><div class="pln_07" style="width:'+bY+'%;background:#dc2626;"></div></div><div class="pln_0w">'+a2+'</div></div><div class="pln_0d"><div class="pln_0s"><div class="pln_07" style="width:'+rw+'%;background:#16a34a;"></div></div><div class="pln_0A">'+pln_g(S)+' <small class="pln_1h">('+pln_l(bK,1)+")</small></div></div></div></div>"}
@@ -1167,18 +1197,22 @@ body{margin:0;padding:16px;background:#f1f5f9}
   }
   function pln_q(){
     if(!pln_f._g)return;pln_u("pln_role_section").style.display="block";
-    var rd=pln_f._g,v2=pln_f._a[pln_f._b],s2=pln_getActiveSummary(v2),useKec=!!(s2&&s2.isKec&&v2),kecCapItems=useKec?pln_getKanalItems(v2,s2._j):null,totScopeCap=useKec?s2._j:rd._s,N=pln_f._h!=="ALL",M,I,aB,P,aO;
+    var rd=pln_f._g,v2=pln_f._a[pln_f._b],s2=pln_getActiveSummary(v2);
+    var rawSD=v2&&v2.ts?rd.dailyRows.filter(function(dr){return dr.ts<=0||dr.ts<=v2.ts}):rd.dailyRows,sdRows=rawSD.length?rawSD:rd.dailyRows,sdTots={},sdSum=0;
+    rd.roles.forEach(function(rn){sdTots[rn]=0});
+    sdRows.forEach(function(dr){rd.roles.forEach(function(rn){var val=dr.counts[rn]||0;sdTots[rn]+=val;sdSum+=val})});
+    var useKec=!!(s2&&s2.isKec&&v2),kecCapItems=useKec?pln_getKanalItems(v2,s2._j):null,totScopeCap=useKec?s2._j:sdSum,N=pln_f._h!=="ALL",M,I,aB,P,aO;
     if(!N){
       if(kecCapItems){M=kecCapItems.map(function(it){return{label:it.name,count:it.count}});I=totScopeCap;aB=totScopeCap>0?100:0;P=M.filter(function(x2){return x2.count>0}).length;aO=M.length}
-      else{M=rd.totals.map(function(x2){return{label:x2.name,count:x2.count}});I=rd._s;aB=rd._s>0?100:0;P=M.filter(function(x2){return x2.count>0}).length;aO=rd.roles.length}
+      else{M=rd.roles.map(function(rn){return{label:rn,count:sdTots[rn]||0}}).sort(function(x1,x2){return x2.count-x1.count});I=sdSum;aB=sdSum>0?100:0;P=M.filter(function(x2){return x2.count>0}).length;aO=rd.roles.length}
     }else{
       var be=rd.roles.filter(function(r2){return r2.toLowerCase()===pln_f._h.toLowerCase()})[0]||pln_f._h;
       if(kecCapItems&&v2){
         var mr=kecCapItems.filter(function(it){return it.key===pln_h(be)})[0],krt=mr?mr.count:0;
-        var recDV=pln_reconcileValues(rd.dailyRows.map(function(dr){return dr.counts[be]||0}),krt);
-        M=rd.dailyRows.map(function(dr,idx){return{label:dr._r,count:recDV[idx]}});I=krt;aB=totScopeCap>0?I/totScopeCap*100:0;
+        var recDV=pln_reconcileValues(sdRows.map(function(dr){return dr.counts[be]||0}),krt);
+        M=sdRows.map(function(dr,idx){return{label:dr._r,count:recDV[idx]}});I=krt;aB=totScopeCap>0?I/totScopeCap*100:0;
       }else{
-        M=rd.dailyRows.map(function(dr){return{label:dr._r,count:dr.counts[be]||0}});I=M.reduce(function(a,b){return a+b.count},0);aB=rd._s>0?I/rd._s*100:0;
+        M=sdRows.map(function(dr){return{label:dr._r,count:dr.counts[be]||0}});I=M.reduce(function(a,b){return a+b.count},0);aB=sdSum>0?I/sdSum*100:0;
       }
       P=M.filter(function(x2){return x2.count>0}).length;aO=M.length
     }
@@ -1214,7 +1248,7 @@ body{margin:0;padding:16px;background:#f1f5f9}
   pln_ON(pln_u("pln_desil_cap_none"),"click",function(){pln_f.desilRows.forEach(function(it){pln_f.desilCapHidden[it.key]=!0});pln_f.desilCapHover=null;pln_renderDesilDonuts()});
   pln_ON(pln_u("pln_desil_prop_all"),"click",function(){pln_f.desilPropHidden={};pln_f.desilPropHover=null;pln_renderDesilDonuts()});
   pln_ON(pln_u("pln_desil_prop_none"),"click",function(){pln_f.desilRows.forEach(function(it){pln_f.desilPropHidden[it.key]=!0});pln_f.desilPropHover=null;pln_renderDesilDonuts()});
-  pln_ON(pln_u("pln_date_select"),"change",function(e){pln_f._b=parseInt(e.target.value,10)||0;pln_f._c="ALL";pln_z();pln_az()});
+  pln_ON(pln_u("pln_date_select"),"change",function(e){pln_f._b=parseInt(e.target.value,10)||0;var cs=pln_f._a[pln_f._b];if(pln_f._c!=="ALL"&&cs&&!cs.rows.some(function(r){return r._m===pln_f._c}))pln_f._c="ALL";pln_z();pln_az()});
   pln_ON(pln_u("pln_sort_select"),"change",function(e){pln_f.sort=e.target.value;pln_f._a[pln_f._b]&&pln_O(pln_f._a[pln_f._b].rows)});
   pln_ON(pln_u("pln_cat_sort"),"change",function(e){pln_f.catSort=e.target.value==="agen_desc"?"agen_desc":"capaian_desc";pln_f._a[pln_f._b]&&pln_A(pln_getActiveSummary(pln_f._a[pln_f._b]))});
   pln_ON(pln_u("pln_toggle_cats"),"click",function(){pln_f._d=!pln_f._d;pln_f._a[pln_f._b]&&pln_A(pln_getActiveSummary(pln_f._a[pln_f._b]))});
